@@ -6,8 +6,8 @@ personal-finance desktop app for Romanian households.
 | Path | What it is |
 |---|---|
 | `docs/app-context.md` | What the app is, who it is for, how it works, what exists so far, open questions |
-| `docs/app-marketing-strategy.md` | The marketing brief |
-
+| `docs/app-marketing-strategy.md` | The brief for the go-to-market strategy |
+| `docs/strategy/` | The strategy itself: [the plan](docs/strategy/PLAN.md), [open decisions](docs/strategy/decisions.md) and one file per deliverable |
 | `site/` | The built landing page: `index.html` (Romanian), `en/index.html` (English), `assets/` |
 | `src/build.mjs` | Builds both pages from one template |
 | `src/content/ro.mjs`, `src/content/en.mjs` | All the page copy, one file per language |
