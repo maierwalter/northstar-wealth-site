@@ -45,6 +45,23 @@ must use the corrected version.
   names and their availability are checked in batch 1 (see the plan).
 - **Answer:** (b), decided 14 Dec 2026. Buy a domain, serve the site from it, and move the app's update check to an address on it in the next beta. A GitHub organisation (c) is left for later.
 
+**Domain availability, checked 14 Dec 2026** with the registries (ROTLD WHOIS for .ro, EURid
+WHOIS for .eu, the .app registry's RDAP, Verisign's RDAP for .com):
+
+| Domain | Status |
+|---|---|
+| `northstarwealth.ro` | free |
+| `northstar-wealth.ro` | free |
+| `northstarwealth.eu` | free |
+| `northstarwealth.app` | free |
+| `northstarwealth.com` | taken (since 2005) |
+| `northstar-wealth.com` | taken |
+| `northstar.ro` | taken (since 2024) |
+
+If the name stays (see D10): `northstarwealth.ro` as the main address for a Romanian-first
+launch, and `northstarwealth.eu` too if the EU plan is serious (about €10 a year each). Buying
+is the owner's step; availability can change any day.
+
 ### D3 · Language of the site and of the app
 
 - **Why it matters:** the brief is Romanian-first and asks for natural Romanian copy, but **the
@@ -126,3 +143,20 @@ must use the corrected version.
 The strategy documents, including pricing scenarios and the risk register, can be read by anyone.
 If any part should stay private, it can live in the private main repo instead
 (`docs/marketing/`). **Answer:** _assumed, to confirm_: the strategy stays in this public repo, as the owner put the brief here. Anything sensitive (real figures, budgets, contacts) goes in the private main repo.
+
+### D10 · Is the name safe to build on?
+
+- **Why it matters:** "Northstar Wealth" is already used by several wealth-management firms in
+  the US and UK [S1–S3], and a UK trade-mark application for NORTHSTAR in Class 9 (software) was
+  published in May 2026 [S4]. None of this is known to block use in Romania, but a clash in the
+  EU register (EUIPO) or the Romanian one (OSIM) for software (Class 9) or financial services
+  (Class 36) could force a rename after launch. Search results will also be shared with those
+  firms.
+- **Options:** (a) keep the name after a register check; (b) keep it and register it as a trade
+  mark in Romania or the EU (fees apply); (c) rename before launch, while it costs only the
+  repos, the app name and the bundle identifier.
+- **Recommendation:** first check the name for free in TMview (https://www.tmdn.org/tmview/),
+  which covers EUIPO and OSIM, for "Northstar" in Classes 9 and 36; then (a) if it's clear, or
+  (c) if there's a conflicting live mark. A lawyer's opinion belongs in the legal review (09). Hold
+  off on buying the domain until this check is done.
+- **Answer:** _open_
