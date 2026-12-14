@@ -29,6 +29,7 @@ must use the corrected version.
 - **Recommendation:** (b). It costs nothing, keeps the website honest, and early macOS/Linux users
   can tell us whether it is worth supporting them.
 - **Answer:** (b), decided 14 Dec 2026. The website offers Windows only; macOS and Linux stay on the releases page, marked "experimental, untested".
+- **Changed, 14 Dec 2026:** the website now offers all four installers, each with its platform's logo. Windows comes first and is the only one called tested; macOS (Apple silicon, Intel) and Linux are labelled "Experimental", with a note that nobody has tested them yet and how to open them past macOS Gatekeeper or an AppImage's permissions. The FAQ answers "Does it work on a Mac or on Linux?" the same way.
 
 ### D2 · Brand, domain and where the downloads live
 

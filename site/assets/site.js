@@ -4,6 +4,7 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const UPDATES = 'https://maierwalter.github.io/northstar-wealth-releases/beta.json';
+const RELEASE_DOWNLOADS = 'https://github.com/maierwalter/northstar-wealth-releases/releases/download/';
 
 // Header turns solid once the hero is scrolled past its top.
 const header = $('.site-header');
@@ -177,17 +178,23 @@ $$('[data-demo]').forEach((box) => {
 
 // The download button points at the newest installer, read from the app's own update file.
 (async () => {
-  const links = $$('[data-download]');
+  // Every installer sits in the same GitHub release as the Windows one, so the newest beta's
+  // Windows URL gives the folder; the file names follow tools/release/manifest.mjs in the app repo.
+  // Only a folder in the official releases repo is accepted: if the update file were ever
+  // tampered with, the buttons keep their built-in links instead of pointing somewhere else.
+  const links = $$('[data-file]');
   const versions = $$('[data-version]');
   if (!links.length) return;
   try {
     const res = await fetch(UPDATES, { cache: 'no-store' });
     const m = await res.json();
-    const url = m.platforms?.['windows-x86_64']?.url;
-    if (!url?.endsWith('.exe')) return;
-    links.forEach((a) => { a.href = url; });
-    versions.forEach((v) => { v.textContent = m.version; });
+    const version = String(m.version ?? '');
+    const dir = `${RELEASE_DOWNLOADS}v${version}/`;
+    if (!/^\d+\.\d+\.\d+(-beta\.\d+)?$/.test(version)) return;
+    if (m.platforms?.['windows-x86_64']?.url !== `${dir}Northstar-Wealth_${version}_windows-x64-setup.exe`) return;
+    links.forEach((a) => { a.href = `${dir}Northstar-Wealth_${version}_${a.dataset.file}`; });
+    versions.forEach((v) => { v.textContent = version; });
   } catch {
-    // Offline or blocked: the links keep pointing at the releases page.
+    // Offline or blocked: the links keep the version the page was built with.
   }
 })();
