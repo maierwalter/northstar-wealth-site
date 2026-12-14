@@ -6,10 +6,27 @@ personal-finance desktop app for Romanian households.
 | Path | What it is |
 |---|---|
 | `docs/app-context.md` | What the app is, who it is for, how it works, what exists so far, open questions |
-| `docs/strategy.md` | The marketing strategy (to come) |
+| `docs/app-marketing-strategy.md` | The marketing brief |
 
-The site itself (a landing page, published with GitHub Pages) comes next. It uses the
-screenshots and the online demo served from the releases repo:
+| `site/` | The built landing page: `index.html` (Romanian), `en/index.html` (English), `assets/` |
+| `src/build.mjs` | Builds both pages from one template |
+| `src/content/ro.mjs`, `src/content/en.mjs` | All the page copy, one file per language |
+
+## The landing page
+
+Plain HTML, CSS and a small script: no framework, no tracking, nothing loaded from other sites.
+Fonts (Inter, Source Serif 4) and the screenshots are served from `site/assets/`.
+
+```sh
+npm run build   # writes site/index.html and site/en/index.html
+npm run serve   # http://localhost:4321/ (Romanian) and /en/ (English)
+```
+
+Change the copy in `src/content/*.mjs`, then build. Don't edit the HTML in `site/` by hand: the
+build overwrites it. The download button reads the newest installer and version from the app's
+update file (`beta.json`) when the page loads, so a new release needs no change here.
+
+The page links to the releases repo:
 
 - Downloads: https://github.com/maierwalter/northstar-wealth-releases/releases
 - Online demo: https://maierwalter.github.io/northstar-wealth-releases/demo/

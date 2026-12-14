@@ -1,0 +1,9 @@
+{
+  "name": "northstar-wealth-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "python3 -m http.server 4321 --bind 127.0.0.1 --directory site"
+  }
+}
