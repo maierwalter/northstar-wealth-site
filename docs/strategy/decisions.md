@@ -28,7 +28,7 @@ must use the corrected version.
   offer all three.
 - **Recommendation:** (b). It costs nothing, keeps the website honest, and early macOS/Linux users
   can tell us whether it is worth supporting them.
-- **Answer:** _open_
+- **Answer:** (b), decided 14 Dec 2026. The website offers Windows only; macOS and Linux stay on the releases page, marked "experimental, untested".
 
 ### D2 · Brand, domain and where the downloads live
 
@@ -43,7 +43,7 @@ must use the corrected version.
 - **Recommendation:** (b) now, (c) optional. The domain costs about €10–15 a year, which breaks the
   €0 budget slightly but is the one cost that protects the brand and the update channel. Candidate
   names and their availability are checked in batch 1 (see the plan).
-- **Answer:** _open_
+- **Answer:** (b), decided 14 Dec 2026. Buy a domain, serve the site from it, and move the app's update check to an address on it in the next beta. A GitHub organisation (c) is left for later.
 
 ### D3 · Language of the site and of the app
 
@@ -55,7 +55,7 @@ must use the corrected version.
   weeks of work, and then every change in two languages); (c) English-only marketing.
 - **Recommendation:** (a), and ask about it in every interview and usability test. Translate the app
   only if English turns out to stop people.
-- **Answer:** _open_
+- **Answer:** (a), decided 14 Dec 2026. The site is in Romanian and English and says the app is in English for now. Interviews and usability tests ask whether that is a problem; the app is translated only if it is.
 
 ### D4 · Price during the soft launch
 
@@ -68,7 +68,7 @@ must use the corrected version.
 - **Recommendation:** (a). Learn willingness to pay from interviews and from the first users
   (04-pricing gives the scenarios and the validation plan), and build payment only once there is
   evidence.
-- **Answer:** _open_
+- **Answer:** (a), decided 14 Dec 2026. Free during the soft launch, presented as a free beta, with a reward for early users. Payment is built only once willingness to pay is shown.
 
 ### D5 · How interactive the online demo should be
 
@@ -85,7 +85,7 @@ must use the corrected version.
     brief rules out.
 - **Recommendation:** (a) for the launch; reconsider (b) once the demo's numbers show visitors
   want more.
-- **Answer:** _open_
+- **Answer:** (a), decided 14 Dec 2026. A guided tour on the existing demo, with a few prepared choices recorded from the real server. Running the calculations in the browser is reconsidered after launch.
 
 ### D6 · How to measure installs and activation
 
@@ -98,7 +98,7 @@ must use the corrected version.
   (c) usage analytics in the app.
 - **Recommendation:** (a). It keeps the privacy promise exactly as it is. Revisit (b) only past a
   few hundred users, and only as an explicit opt-in.
-- **Answer:** _open_
+- **Answer:** (a), decided 14 Dec 2026. No tracking in the app. Privacy-friendly website analytics, GitHub download counts, voluntary feedback, surveys and interviews.
 
 ### D7 · Signed installers
 
@@ -112,17 +112,17 @@ must use the corrected version.
 - **Recommendation:** (a) for the soft launch with the first users, whom we can support one by one;
   (b) before any wider promotion. The release pipeline was built so signing can be added with
   secrets only.
-- **Answer:** _open_
+- **Answer:** (a) then (b), decided 14 Dec 2026. The soft launch is unsigned, with clear instructions; installers are signed before any wider promotion.
 
 ### D8 · Time available
 
 - **Why it matters:** every effort estimate and the roadmap depend on it.
 - **Question:** roughly how many hours a week can go into Northstar, and how should they split
   between the product and marketing?
-- **Answer:** _open_
+- **Answer:** _assumed, to confirm_: about 5–8 hours a week, split roughly half product, half marketing. Effort estimates use this until the owner says otherwise.
 
 ### D9 · This repo is public
 
 The strategy documents, including pricing scenarios and the risk register, can be read by anyone.
 If any part should stay private, it can live in the private main repo instead
-(`docs/marketing/`). **Answer:** _open_
+(`docs/marketing/`). **Answer:** _assumed, to confirm_: the strategy stays in this public repo, as the owner put the brief here. Anything sensitive (real figures, budgets, contacts) goes in the private main repo.
