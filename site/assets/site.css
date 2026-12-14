@@ -452,6 +452,21 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 .dl-steps li { counter-increment: s; display: grid; grid-template-columns: 30px 1fr; gap: 12px; color: var(--on-navy-muted); font-size: .95rem; }
 .dl-steps li::before { content: counter(s); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--navy-3); color: var(--on-navy); font-weight: 700; font-size: .85rem; }
 .dl-steps li b { color: var(--on-navy); }
+.platforms { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.platform { display: grid; grid-template-columns: 28px 1fr 22px; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 14px; border: 1px solid var(--navy-3); background: rgb(255 255 255 / 3%); color: var(--on-navy); text-decoration: none; transition: background .2s, border-color .2s, transform .2s; }
+.platform:hover { background: rgb(255 255 255 / 7%); border-color: rgb(244 241 232 / 30%); transform: translateY(-1px); }
+.platform:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.platform .logo { width: 26px; height: 26px; }
+.platform > svg:last-child { width: 20px; height: 20px; color: var(--on-navy-muted); }
+.pl-text { display: grid; gap: 2px; min-width: 0; }
+.pl-text b { font-size: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.pl-text em { font-style: normal; font-weight: 600; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; border: 1px solid rgb(244 241 232 / 28%); color: var(--on-navy-muted); }
+.pl-text small { color: var(--on-navy-muted); font-size: .86rem; }
+.platform.primary { background: var(--gold); border-color: var(--gold); color: var(--navy); box-shadow: 0 8px 24px -8px rgb(201 162 39 / 60%); }
+.platform.primary:hover { background: var(--gold-hover); border-color: var(--gold-hover); }
+.platform.primary small, .platform.primary > svg:last-child { color: rgb(11 31 58 / 75%); }
+.pl-notes { margin: 20px 0 0; padding: 0 0 0 18px; display: grid; gap: 6px; color: var(--on-navy-muted); font-size: .86rem; }
+.dl-main > .fine { margin-top: 16px; }
 .download .fine { color: var(--on-navy-muted); }
 .download .fine a { color: var(--on-navy); }
 @media (max-width: 860px) { .dl-card { grid-template-columns: 1fr; } .dl-steps { border-left: 0; border-top: 1px solid var(--navy-3); } }
