@@ -26,6 +26,11 @@ Change the copy in `src/content/*.mjs`, then build. Don't edit the HTML in `site
 build overwrites it. The download button reads the newest installer and version from the app's
 update file (`beta.json`) when the page loads, so a new release needs no change here.
 
+Every push to `main` publishes `site/` to GitHub Pages
+(https://maierwalter.github.io/northstar-wealth-site/), through `.github/workflows/pages.yml`. The
+workflow rebuilds the pages first and stops if the committed HTML doesn't match the content files,
+so build before you commit.
+
 The page links to the releases repo:
 
 - Downloads: https://github.com/maierwalter/northstar-wealth-releases/releases
