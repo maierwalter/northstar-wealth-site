@@ -1,173 +1,114 @@
-// Romanian copy for the home page. Written in Romanian, not translated: have a native speaker
-// read it before launch. Every claim must match docs/app-context.md and docs/strategy/decisions.md.
+// Romanian copy for the home page (version 2), adapted from the English page and from v1's
+// Romanian wording. Have a native speaker read it before launch. Every claim must match
+// docs/app-context.md and docs/strategy/decisions.md; every figure is the demo household's.
+// Amounts follow Romanian usage: 122.851 €.
 export default {
   lang: 'ro',
   locale: 'ro_RO',
-  title: 'Northstar Wealth: planificarea financiară a familiei, pe calculatorul tău',
+  title: 'Northstar Wealth: vezi încotro se îndreaptă familia ta',
   description:
-    'Salarii, credite, casă, economii și pensii într-un singur loc, proiectate până la 30 de ani în trei scenarii. Pentru gospodăriile din România. Datele rămân criptate pe calculatorul tău.',
+    'Salarii, credit, casă, economii și pensii, proiectate 30 de ani înainte în trei scenarii, cu teste de criză și soluții. Pentru gospodăriile din România. Datele rămân criptate pe calculatorul tău.',
   skip: 'Sari la conținut',
   otherLang: { href: 'en/', label: 'EN', name: 'English' },
-  nav: { how: 'Cum funcționează', features: 'Funcții', privacy: 'Confidențialitate', faq: 'Întrebări', cta: 'Descarcă' },
+  nav: { label: 'Principal', how: 'Cum funcționează', privacy: 'Confidențialitate', faq: 'Întrebări', download: 'Descarcă' },
 
   hero: {
-    badge: ['Beta', 'Gratuit în perioada de beta'],
-    title: ['Banii familiei.', 'Pe calculatorul tău.', 'Sub controlul tău.'],
-    sub: 'Northstar Wealth adună salariile, creditele, casa, economiile și pensiile într-un singur loc și îți arată încotro se îndreaptă gospodăria în următorii 30 de ani. Datele rămân criptate pe calculatorul tău.',
-    cta: 'Descarcă pentru Windows',
+    title: 'Vezi încotro se îndreaptă familia ta',
+    sub: 'Salariile, creditul, casa și pensiile voastre, proiectate 30 de ani înainte în trei scenarii. Totul rulează pe calculatorul tău, iar datele rămân criptate acolo.',
     demo: 'Încearcă demo-ul',
-    meta: 'Windows 10 și 11, 64-bit · Versiunea {version} · Interfața aplicației este în engleză',
-    alt: 'Pagina de proiecții din Northstar Wealth: averea netă în trei scenarii, pentru o gospodărie fictivă',
-    float: ['Scenariul pesimist: economiile se termină în mai 2031', 'Soluție: încă 70 € pe lună până în decembrie 2028'],
-    live: 'Demo live',
+    download: 'Descarcă pentru Windows',
+    note: 'Gratuit în perioada de beta.',
+    tag: 'Gospodărie demo, fictivă',
+    alt: 'Pagina de proiecții: averea netă pe zece ani, în trei scenarii, pentru o gospodărie fictivă. Pesimist 122.851 €, de bază 280.373 €, optimist 407.824 €.',
   },
 
-  stats: [
-    [14, 'pagini, de azi până la pensie'],
-    [3, 'scenarii, unul lângă altul'],
-    [9, 'crize istorice de testat'],
-    [30, 'de ani, proiectați lună de lună'],
-  ],
-
-  problem: {
-    eyebrow: 'Problema',
-    title: 'Fiecare bancă vede doar o bucată din banii voștri.',
-    lead: 'Salariile intră într-un cont, creditul e la altă bancă, pensia privată la un fond, iar casa nu apare nicăieri. Nimeni nu vede tot și nimeni nu vă spune dacă sunteți pe drumul bun.',
-    after: 'Northstar pune toate piesele laolaltă, într-o singură imagine a gospodăriei, și o duce mai departe în timp.',
-    chips: [
-      ['Salarii', 'net din brut, CAS, CASS'],
-      ['Credite', 'IRCC, ROBOR + marjă'],
-      ['Casa și garajul', 'valoare, chirie'],
-      ['Economii', 'în lei și în euro'],
-      ['Investiții', 'ETF-uri, acțiuni'],
-      ['Pilonul II', 'fondul de pensii'],
-      ['Pilonul III', 'deductibil până la 400 €'],
-      ['Contul copilului', 'alocație, facultate'],
+  pieces: {
+    title: 'Fiecare bancă vede doar o parte.',
+    lead: 'Salariile intră într-un cont, creditul e la altă bancă, Pilonul II stă la un fond, iar casa nu apare nicăieri. Nimeni nu vede tot, așa că nimeni nu vă poate spune dacă sunteți pe drumul bun.',
+    items: [
+      ['Salariile', 'net din brut, cu CAS și CASS'],
+      ['Creditul ipotecar', 'IRCC sau ROBOR plus marjă'],
+      ['Casa', 'valoarea ei și chiria, dacă o închiriezi'],
+      ['Economiile', 'în lei și în euro'],
+      ['Pilonii II și III', 'pensiile private'],
+      ['Contul copilului', 'și alocația'],
     ],
+    after: 'Northstar le pune într-o singură imagine, în euro la cursul BNR. Gospodăria demo are azi o avere netă de 182.151 € și e pe plan.',
+    alt: 'Panoul de control: avere netă 182.151 €, datorii totale 72.362 €, 2.162 lei rămași luna aceasta, pe plan, și două avertismente.',
   },
 
-  loop: {
-    eyebrow: 'Cum funcționează',
-    title: 'Introduci o dată. Apoi doar verifici.',
-    lead: 'Prima configurare durează o seară. După aceea, câteva minute pe lună țin planul la zi.',
-    steps: [
-      ['Introduci', 'Un ghid te duce prin gospodărie: venituri, credite, proprietăți, obiective. Ce nu ai la îndemână, sari.'],
-      ['Proiectezi', 'Totul merge înainte lună de lună, până la 30 de ani, în trei scenarii.'],
-      ['Testezi', 'Vezi ce ar face o criză: o pierdere de venit, o scădere a bursei sau o criză ca în 2009.'],
-      ['Corectezi', 'Fiecare avertisment vine cu două până la patru soluții calculate din cifrele tale.'],
-      ['Revii lunar', 'Un check-in de câteva minute actualizează soldurile și arată dacă ești pe plan.'],
+  futures: {
+    title: 'O gospodărie, trei viitoruri.',
+    lead: 'Nimeni nu știe ce vor face salariile, dobânzile și bursele. De aceea Northstar duce planul înainte lună de lună de trei ori, pesimist, de bază și optimist, și îți arată diferența. Averea netă a gospodăriei demo în decembrie 2036:',
+    scenarios: [
+      ['Pesimist', '122.851 €', 'Economiile se termină în mai 2031'],
+      ['De bază', '280.373 €', 'Economiile ajung până la capăt'],
+      ['Optimist', '407.824 €', 'Economiile ajung până la capăt'],
     ],
-    back: 'Cifrele noi intră înapoi în proiecție, așa că planul rămâne mereu la zi.',
+    goals: 'Fiecare obiectiv primește un răspuns în fiecare scenariu. Fondul pentru facultatea copilului e pe drumul bun în scenariul de bază și are un minus de 10.385 € în cel pesimist.',
+    alt: 'Pagina de obiective: facultatea copilului, construcția unei case și economiile gospodăriei, fiecare pe drumul bun sau cu un minus în scenariile pesimist, de bază și optimist.',
+    note: 'Gospodărie demo, fictivă. Estimări, nu consultanță financiară.',
   },
 
-  future: {
-    eyebrow: 'Viitorul',
-    title: 'Vezi unde vă duc deciziile de azi.',
-    lead: 'Northstar proiectează averea netă a gospodăriei lună de lună, în trei scenarii: pesimist, de bază și optimist. Evenimentele planificate, de la o mașină nouă la facultatea copilului, apar pe grafic.',
-    checks: [
-      'Peste 5, 10, 20 sau 30 de ani, ori până la pensie',
-      'În euro de atunci sau în euro de azi, fără inflație',
-      'Luna în care s-ar termina economiile, dacă s-ar termina',
-      'Fiecare ipoteză are sursa și data ei, și o poți schimba',
+  crisis: {
+    title: 'Testează anul greu înainte să vină.',
+    lead: 'Alegi o criză: pierderea unui venit, o scădere a bursei sau una din nouă crize reale, cum a fost România în 2009–2012. Northstar o aplică planului tău și îți arată cât de adâncă e groapa și cât durează. Unul dintre testele salvate ale gospodăriei demo:',
+    facts: [
+      ['24.166 €', 'rămân în fondul de urgență în punctul cel mai de jos, în iunie 2027. Unsprezece luni de cheltuieli esențiale.'],
+      ['61%', 'din venit ar merge la rate în cel mai rău moment, față de 27% fără criză.', true],
+      ['−9.248 €', 'din averea netă în punctul cel mai adânc, adică 4,8%.', true],
     ],
-    chart: {
-      label: 'Grafic ilustrativ: averea netă a unei gospodării fictive, în trei scenarii, pe 30 de ani',
-      years: ['Azi', '2031', '2036', '2041', '2046', '2051', '2056'],
-      lines: ['Optimist', 'Bază', 'Pesimist'],
-      events: ['Casa nouă', 'Facultatea'],
-      legend: ['Scenariul de bază', 'Pesimist – optimist', 'Eveniment sau obiectiv'],
-      note: 'Grafic ilustrativ, nu cifre reale.',
-    },
+    link: 'Deschide testele de criză în demo',
   },
 
-  tour: {
-    eyebrow: 'Ce face',
-    title: 'Tot ce contează pentru planul familiei.',
-    lead: 'Paisprezece pagini, de la cifrele de azi la pensie. Câteva dintre ele:',
-    tabs: [
-      ['dashboard', 'Panou de control', 'Averea netă, datoriile, ce rămâne luna aceasta, statusul planului și plățile din următoarele 30 de zile.'],
-      ['projections', 'Proiecții', 'Trei scenarii, lună de lună, cu evenimentele de viață și obiectivele marcate pe grafic.'],
-      ['crisis-test', 'Teste de criză', 'Un șoc izolat, o criză completă sau una din nouă crize istorice, de la șocul petrolului din 1973 la România 2009–2012.'],
-      ['warnings', 'Avertismente și soluții', 'Ce nu merge, până când și cu cât, plus soluții pe care le încerci una lângă alta înainte să schimbi ceva.'],
-      ['loans', 'Credite', 'Dobândă fixă, variabilă sau fixă apoi variabilă, grafic de rambursare și simulator de rambursare anticipată.'],
-      ['pensions', 'Pensii', 'Pilonul I după Legea 360/2023 și fondurile din Pilonii II și III, pentru fiecare adult.'],
-      ['goals', 'Obiective', 'Facultatea copilului, o casă, un fond de siguranță: pe drumul bun sau cât lipsește, și cât să pui deoparte lunar.'],
+  through: {
+    title: 'Apoi îți arată o cale de ieșire.',
+    lead: 'Northstar verifică planul după opt semnale de avertizare, în scenariile de bază și pesimist. Fiecare avertisment vine cu două până la patru soluții calculate din cifrele tale, pe care le încerci una lângă alta înainte să schimbi ceva. Pentru gospodăria demo, o schimbare mică e de ajuns:',
+    changes: [
+      ['70 €', 'economisiți în plus în fiecare lună, până în decembrie 2028'],
+      ['3 din 3', 'obiective pe drumul bun, în loc de 2 din 3'],
+      ['831.241 €', 'avere netă în decembrie 2056 în scenariul de bază, cu 3.218 € mai mult'],
     ],
-    alt: 'Captură din Northstar Wealth: {name}, cu o gospodărie fictivă',
-  },
-
-  romania: {
-    eyebrow: 'Făcut pentru România',
-    title: 'Reguli românești, calculate, nu aproximate.',
-    lead: 'Aplicațiile internaționale nu știu ce e IRCC sau Pilonul II. Northstar le are în calcule, iar fiecare rată și prag își arată sursa și data. Orice sumă poate fi în lei sau în euro; totalurile sunt în euro, la cursul BNR.',
-    cards: [
-      ['Salarii și taxe', 'Net din brut, cu CAS, CASS, impozit și deducerea personală. Alocația copiilor, după vârstă.', ['CAS 25%', 'CASS 10%', 'Deducere personală', 'Alocație']],
-      ['Credite', 'Dobânzi fixe, variabile sau fixe apoi variabile, pe IRCC, ROBOR sau EURIBOR plus marjă.', ['IRCC', 'ROBOR 3M și 6M', 'EURIBOR', 'Rambursare anticipată']],
-      ['Pensii', 'Punctajul din Pilonul I, fondurile din Pilonii II și III, plata integrală sau lunară.', ['Legea 360/2023', 'Pilonul II', 'Pilonul III', 'Ghid CNPP']],
-    ],
+    alt: 'O soluție în aplicație: economisești 70 € pe lună în plus până în decembrie 2028. Avertismentul dispare, iar 3 din 3 obiective sunt pe drumul bun, în loc de 2.',
+    note: 'Demo-ul arată o gospodărie fictivă. Ca să planifici cu cifrele tale, instalează aplicația. Estimări, nu consultanță financiară.',
   },
 
   privacy: {
-    eyebrow: 'Confidențialitate',
-    title: 'Datele voastre nu pleacă de acasă.',
-    lead: 'Northstar rulează pe calculatorul tău. Nu are cont în cloud, nu sincronizează nimic și nu urmărește ce faci în aplicație.',
-    checks: [
-      'Baza de date e criptată cu SQLCipher; cheia e protejată de parola ta și de o cheie de recuperare separată.',
-      'Copiile de siguranță rămân criptate.',
-      'Un buton ascunde toate sumele de pe ecran, când îți partajezi ecranul.',
-      'Aplicația face doar două cereri pe internet, fără date despre gospodărie: cursul EUR/RON de la BNR și verificarea actualizărilor.',
+    title: 'Cifrele voastre rămân acasă.',
+    lead: 'Northstar rulează pe calculatorul tău. Nu are cont, nu are cloud și nu urmărește nimic.',
+    points: [
+      ['Criptat pe calculatorul tău', 'Baza de date e criptată cu SQLCipher. O deschide parola ta, dar și o cheie de recuperare pe care o vezi o singură dată.'],
+      ['Două cereri, fără date despre gospodărie', 'Aplicația cere de pe internet doar două lucruri: cursul EUR/RON de la BNR și dacă există o actualizare.'],
+      ['Copiile de siguranță rămân criptate', 'Un singur fișier, pe care îl restaurezi din Setări. Înainte de fiecare actualizare, aplicația face întâi o copie a datelor.'],
+      ['Un buton ascunde toate sumele', 'Pentru când îți partajezi ecranul.'],
     ],
-    caution: 'Fără parolă sau fără cheia de recuperare, datele nu mai pot fi deschise. De nimeni.',
-    pc: 'Calculatorul tău · criptat',
-    vault: ['Venituri', 'Credite', 'Proprietăți', 'Economii', 'Pensii', 'Obiective'],
-    reqs: [
-      ['Curs BNR', 'curs.bnr.ro, cel mult o dată pe zi'],
-      ['Actualizări', 'un fișier mic, la pornire'],
-    ],
-    nope: ['Cont în cloud', 'Sincronizare', 'Reclame', 'Urmărire'],
+    caution: 'Fără parolă sau fără cheia de recuperare, datele nu mai pot fi deschise de nimeni. Nici de noi.',
   },
 
-  demo: {
-    eyebrow: 'Demo interactiv',
-    title: 'Încearcă-l pe o familie fictivă.',
-    lead: 'Fără cont, fără e-mail, fără cifrele tale. Explorează aplicația adevărată cu o gospodărie inventată: proiecții, teste de criză, avertismente și soluții.',
-    play: 'Pornește demo-ul',
-    size: 'Rulează în browser · aproximativ 3,5 MB',
-    note: 'Cifrele sunt ilustrative. În demo nu se salvează nimic.',
-    open: 'Deschide într-o fereastră nouă',
-    frameTitle: 'Demo Northstar Wealth',
-    alt: 'Pagina de proiecții din demo',
-  },
-
-  honest: {
-    eyebrow: 'Pe față',
-    title: 'Ce face și ce nu face Northstar.',
-    cards: [
-      ['Introduci datele de mână', 'Nu se conectează la bancă. E o alegere: nu dai nimănui acces la conturi. Prima configurare durează, dar ghidul te lasă să sari peste ce nu ai.'],
-      ['Estimări, nu sfaturi', 'Cifrele sunt estimări pe baza datelor și ipotezelor tale. Nu e consultanță financiară; pentru decizii importante, vorbește cu un specialist.'],
-      ['Făcută pentru Windows', 'Aplicația este făcută și testată pe Windows 10 și 11. Există și versiuni pentru Mac și Linux, dar nu le-a testat încă nimeni. Interfața este în engleză, deocamdată.'],
-      ['Beta gratuit', 'E o versiune beta, gratuită, cu actualizări semnate care se instalează din aplicație. Părerea ta ne ajută să o facem mai bună.'],
-    ],
-  },
-
-  faq: {
-    title: 'Întrebări frecvente',
+  beta: {
+    title: 'Ce e bine să știi înainte să începi.',
     items: [
+      ['Introduci cifrele singur', 'Nu se conectează la bancă, intenționat: nimeni nu primește acces la conturile tale. Prima configurare durează o seară și poți sări peste ce nu ai la îndemână.'],
+      ['Estimări, nu sfaturi', 'Tot ce arată e calculat din cifrele și ipotezele tale. Pentru decizii importante, vorbește cu un specialist.'],
+      ['Făcută pentru Windows, în engleză', 'Aplicația e făcută și testată pe Windows 10 și 11. Există și versiuni pentru Mac și Linux, dar nu le-a testat încă nimeni. Regulile sunt românești; interfața e în engleză, deocamdată.'],
+      ['Un beta gratuit', 'Gratuită cât timp e în beta. Actualizările sunt semnate și se instalează din aplicație.'],
+    ],
+    faqTitle: 'Întrebări frecvente',
+    faq: [
       ['Sunt datele mele în siguranță?', 'Datele stau doar pe calculatorul tău, într-o bază de date criptată cu SQLCipher. Cheia e protejată de parola ta și, separat, de o cheie de recuperare pe care o primești o singură dată. Criptarea nu elimină orice risc: ține calculatorul actualizat și păstrează cheia de recuperare într-un loc sigur, offline.'],
       ['Ce se întâmplă dacă îmi uit parola?', 'Deschizi datele cu cheia de recuperare primită la configurare. Fără parolă și fără cheie, datele nu pot fi recuperate de nimeni, nici de noi.'],
       ['De ce nu se conectează la bancă?', 'Ca să nu dai acces la conturi unei terțe părți și ca datele să nu plece de pe calculator. Introduci soldurile o dată, apoi le actualizezi lunar, în câteva minute.'],
-      ['Cât costă?', 'În perioada de beta, Northstar e gratuit.'],
       ['De ce mă avertizează Windows la instalare?', 'Instalatorul nu e încă semnat cu un certificat Microsoft, așa că SmartScreen îl tratează ca necunoscut. Alege „Mai multe informații”, apoi „Rulați oricum”. Actualizările din aplicație sunt semnate și verificate înainte de instalare.'],
       ['Merge pe Mac sau pe Linux?', 'Există versiuni pentru Mac (Apple silicon și Intel, macOS 11 sau mai nou) și pentru Linux pe 64 de biți, făcute din același cod ca aplicația pentru Windows. Sunt experimentale: nu le-a testat încă nimeni. Dacă încerci una, spune-ne cum a mers.'],
-      ['Este consultanță financiară?', 'Nu. Northstar e un instrument de planificare: arată estimări pe baza cifrelor și ipotezelor tale. Ratele și regulile se schimbă; le găsești în Setări, fiecare cu sursa și data ei.'],
       ['E doar pentru familii cu copii?', 'Nu. E gândit pentru gospodării cu doi adulți, cu sau fără copii, care vor să-și vadă împreună situația de azi și drumul înainte.'],
     ],
   },
 
   download: {
-    eyebrow: 'Descarcă',
-    title: 'Începe cu demo-ul. Continuă cu familia ta.',
-    lead: 'Instalarea durează un minut. Primul plan util, o seară.',
+    title: 'Începe cu demo-ul, apoi fă-ți planul tău.',
+    lead: 'Demo-ul rulează în browser, cu o gospodărie fictivă, și nu instalezi nimic. Când vrei cifrele tale, instalează aplicația: durează un minut, iar un prim plan util, o seară.',
+    demo: 'Încearcă demo-ul',
+    demoNote: 'Aproximativ 3,5 MB · nu se salvează nimic',
     card: 'Alege-ți calculatorul',
     ver: 'Versiunea {version} · gratuit în beta',
     platforms: {
@@ -178,13 +119,13 @@ export default {
     },
     notes: [
       'Versiunile pentru Mac și Linux sunt făcute din același cod ca cea pentru Windows, dar nu le-a testat încă nimeni.',
-      'Pe Mac, dacă îți spune că Apple nu poate verifica aplicația: deschide Configurări sistem → Confidențialitate și securitate și alege „Deschide oricum”.',
-      'Pe Linux, fă fișierul executabil (Proprietăți → Permisiuni sau chmod +x), apoi deschide-l.',
+      'Pe Mac, dacă îți spune că Apple nu poate verifica aplicația, deschide Configurări sistem, apoi Confidențialitate și securitate, și alege „Deschide oricum”.',
+      'Pe Linux, fă fișierul executabil (Proprietăți, apoi Permisiuni, sau chmod +x), apoi deschide-l.',
     ],
     all: 'Toate versiunile și notele de lansare sunt pe {link}.',
     stepsTitle: 'După descărcare',
     steps: [
-      ['Pornește instalatorul.', 'Dacă Windows te avertizează, alege „Mai multe informații”, apoi „Rulați oricum”. Pe Mac sau Linux, vezi notele de lângă butoane.'],
+      ['Pornește instalatorul.', 'Dacă Windows te avertizează, alege „Mai multe informații”, apoi „Rulați oricum”.'],
       ['Alege o parolă', 'și notează cheia de recuperare într-un loc sigur, offline.'],
       ['Încearcă cu date demo', 'sau completează gospodăria cu ghidul. Poți sări peste orice.'],
       ['Fă o copie de siguranță', 'din Setări, când aplicația îți amintește.'],
@@ -193,9 +134,9 @@ export default {
 
   footer: {
     tagline: 'Direcția financiară a familiei tale.',
-    links: [['#demo', 'Demo'], ['{releases}', 'Toate versiunile'], ['#confidentialitate', 'Confidențialitate'], ['#intrebari', 'Întrebări']],
+    links: [['{demo}', 'Demo'], ['{releases}', 'Toate versiunile'], ['#confidentialitate', 'Confidențialitate'], ['#intrebari', 'Întrebări']],
     disclaimer:
       'Northstar Wealth este un instrument de planificare personală. Tot ce afișează, inclusiv graficele de rambursare, proiecțiile, taxele și pensiile, sunt estimări bazate pe datele și ipotezele introduse de tine, nu consultanță financiară. Ratele și referințele legale pot fi depășite; verifică-le cu un specialist înainte de a lua decizii financiare.',
   },
-  ids: { how: 'cum-functioneaza', features: 'functii', privacy: 'confidentialitate', demo: 'demo', faq: 'intrebari', download: 'descarca' },
+  ids: { how: 'cum-functioneaza', privacy: 'confidentialitate', faq: 'intrebari', download: 'descarca' },
 };

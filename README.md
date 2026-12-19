@@ -15,7 +15,13 @@ personal-finance desktop app for Romanian households.
 ## The landing page
 
 Plain HTML, CSS and a small script: no framework, no tracking, nothing loaded from other sites.
-Fonts (Inter, Source Serif 4) and the screenshots are served from `site/assets/`.
+The font (Instrument Sans, under the SIL Open Font License), the dawn background and the
+screenshots are served from `site/assets/`.
+
+Eight sections, running from night to day: the opening at dawn; every bank sees one piece; one
+household, three futures; the crisis test; the way through (with the sunrise); privacy; what to
+know about the beta, with the questions; and the download. Every figure is the fictional demo
+household's, as the screenshots and the online demo show it.
 
 ```sh
 npm run build   # writes site/index.html and site/en/index.html
