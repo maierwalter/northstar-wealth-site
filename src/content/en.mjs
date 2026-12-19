@@ -1,173 +1,113 @@
-// English copy for the home page. Every claim must match docs/app-context.md and
-// docs/strategy/decisions.md.
+// English copy for the home page (version 2). Written first; the Romanian page follows it.
+// Every claim must match docs/app-context.md and docs/strategy/decisions.md. Every figure is
+// from the demo household, as the screenshots in site/assets/shots/ and the online demo show it.
 export default {
   lang: 'en',
   locale: 'en_GB',
-  title: 'Northstar Wealth: family financial planning, on your own computer',
+  title: 'Northstar Wealth: see where your family is heading',
   description:
-    'Salaries, loans, home, savings and pensions in one place, projected up to 30 years in three scenarios. Built for households in Romania. Your data stays encrypted on your computer.',
+    'Salaries, mortgage, home, savings and pensions, carried 30 years forward in three scenarios, with crisis tests and fixes. For Romanian households. Your data stays encrypted on your computer.',
   skip: 'Skip to content',
   otherLang: { href: '../', label: 'RO', name: 'Română' },
-  nav: { how: 'How it works', features: 'Features', privacy: 'Privacy', faq: 'FAQ', cta: 'Download' },
+  nav: { label: 'Main', how: 'How it works', privacy: 'Privacy', faq: 'Questions', download: 'Download' },
 
   hero: {
-    badge: ['Beta', 'Free during the beta'],
-    title: ['Your family’s finances.', 'Your computer.', 'Your control.'],
-    sub: 'Northstar Wealth brings salaries, loans, your home, savings and pensions together in one place, and shows where your household is heading over the next 30 years. Your data stays encrypted on your computer.',
-    cta: 'Download for Windows',
+    title: 'See where your family is heading',
+    sub: 'Your salaries, mortgage, home and pensions, carried 30 years forward in three scenarios. It runs on your computer, and your data stays encrypted there.',
     demo: 'Try the demo',
-    meta: 'Windows 10 and 11, 64-bit · Version {version} · Built for Romanian households',
-    alt: 'The Northstar Wealth projections page: net worth in three scenarios, for a fictional household',
-    float: ['Pessimistic case: savings run out in May 2031', 'Fix: save € 70 more a month until Dec 2028'],
-    live: 'Live demo',
+    download: 'Download for Windows',
+    note: 'Free during the beta.',
+    tag: 'Fictional demo household',
+    alt: 'The Projections page: net worth over ten years in three scenarios for a fictional household. Pessimistic € 122,851, base € 280,373, optimistic € 407,824.',
   },
 
-  stats: [
-    [14, 'pages, from today to retirement'],
-    [3, 'scenarios, side by side'],
-    [9, 'historical crises to test'],
-    [30, 'years, projected month by month'],
-  ],
-
-  problem: {
-    eyebrow: 'The problem',
-    title: 'Every bank sees only one piece of your money.',
-    lead: 'Salaries land in one account, the mortgage is with another bank, the private pension sits with a fund, and the house shows up nowhere. Nobody sees all of it, and nobody tells you whether you are on track.',
-    after: 'Northstar puts every piece together in one picture of the household, and carries it forward in time.',
-    chips: [
-      ['Salaries', 'net from gross, CAS, CASS'],
-      ['Loans', 'IRCC, ROBOR + margin'],
-      ['Home and garage', 'value, rent'],
-      ['Savings', 'in RON and EUR'],
-      ['Investments', 'ETFs, shares'],
-      ['Pillar 2', 'pension fund'],
-      ['Pillar 3', 'deductible up to €400'],
-      ['Child’s account', 'allowance, university'],
+  pieces: {
+    title: 'Every bank sees one piece of your money.',
+    lead: 'The salaries land in one account, the mortgage is at another bank, Pillar 2 sits with a fund, and the home shows up nowhere. Nobody sees all of it, so nobody can tell you whether you are on track.',
+    items: [
+      ['Salaries', 'net from gross, with CAS and CASS'],
+      ['The mortgage', 'IRCC or ROBOR plus a margin'],
+      ['Your home', 'its value, and the rent if you let it'],
+      ['Savings', 'in lei and in euro'],
+      ['Pillars 2 and 3', 'your private pensions'],
+      ['Your child’s account', 'and the child allowance'],
     ],
+    after: 'Northstar puts them in one picture, in euro at the BNR rate. The demo household has € 182,151 of net worth today, and is on plan.',
+    alt: 'The dashboard: net worth € 182,151, total debt € 72,362, RON 2,162 left over this month, on plan, and two warnings that need attention.',
   },
 
-  loop: {
-    eyebrow: 'How it works',
-    title: 'Enter it once. Then just check in.',
-    lead: 'The first setup takes an evening. After that, a few minutes a month keep the plan current.',
-    steps: [
-      ['Enter', 'A guided setup walks through the household: income, loans, property, goals. Skip what you don’t have to hand.'],
-      ['Project', 'Everything runs forward month by month, up to 30 years, in three scenarios.'],
-      ['Test', 'See what a crisis would do: lost income, a market fall, or a crisis like 2009.'],
-      ['Fix', 'Every warning comes with two to four fixes worked out from your own numbers.'],
-      ['Check in', 'A few minutes a month update the balances and show whether you are on plan.'],
+  futures: {
+    title: 'One household, three futures.',
+    lead: 'Nobody knows what salaries, rates and markets will do. So Northstar runs your plan forward month by month three times, pessimistic, base and optimistic, and shows you the difference. The demo household’s net worth in December 2036:',
+    scenarios: [
+      ['Pessimistic', '€ 122,851', 'Savings run out in May 2031'],
+      ['Base', '€ 280,373', 'Savings last throughout'],
+      ['Optimistic', '€ 407,824', 'Savings last throughout'],
     ],
-    back: 'The new figures feed back into the projection, so the plan is always current.',
+    goals: 'Each goal gets an answer in every scenario too. The child’s university fund is on track in the base case, and € 10,385 short in the pessimistic one.',
+    alt: 'The Goals page: a university fund, a house build and the household’s savings, each on track or short in the pessimistic, base and optimistic cases.',
+    note: 'Fictional demo household. Estimates, not financial advice.',
   },
 
-  future: {
-    eyebrow: 'The future',
-    title: 'See where today’s decisions lead.',
-    lead: 'Northstar projects the household’s net worth month by month in three scenarios: pessimistic, base and optimistic. Planned events, from a new car to a child’s university, show on the chart.',
-    checks: [
-      'Over 5, 10, 20 or 30 years, or until retirement',
-      'In euros of the time, or in today’s euros without inflation',
-      'The month savings would run out, if they would',
-      'Every assumption shows its source and date, and you can change it',
+  crisis: {
+    title: 'Test the bad year before it comes.',
+    lead: 'Choose a crisis: losing an income, a market fall, or one of nine real ones, such as Romania in 2009–12. Northstar replays it on your plan and shows how deep the hole gets and how long it lasts. One of the demo household’s saved tests:',
+    facts: [
+      ['€ 24,166', 'left in the emergency fund at its lowest, in June 2027. Eleven months of essential spending.'],
+      ['61%', 'of income would go to loan payments at the worst point, against 27% without the crisis.', true],
+      ['−€ 9,248', 'off net worth at the deepest point, 4.8% of it.', true],
     ],
-    chart: {
-      label: 'Illustrative chart: the net worth of a fictional household in three scenarios over 30 years',
-      years: ['Today', '2031', '2036', '2041', '2046', '2051', '2056'],
-      lines: ['Optimistic', 'Base', 'Pessimistic'],
-      events: ['New home', 'University'],
-      legend: ['Base scenario', 'Pessimistic to optimistic', 'Event or goal'],
-      note: 'Illustrative chart, not real figures.',
-    },
+    link: 'Open the crisis tests in the demo',
   },
 
-  tour: {
-    eyebrow: 'What it does',
-    title: 'Everything that matters for a family plan.',
-    lead: 'Fourteen pages, from today’s figures to retirement. A few of them:',
-    tabs: [
-      ['dashboard', 'Dashboard', 'Net worth, debt, what is left this month, the plan status and the payments due in the next 30 days.'],
-      ['projections', 'Projections', 'Three scenarios, month by month, with life events and goals marked on the chart.'],
-      ['crisis-test', 'Crisis tests', 'A single shock, a full crisis, or one of nine historical crises from the 1973 oil shock to Romania 2009–12.'],
-      ['warnings', 'Warnings and fixes', 'What is wrong, by when and by how much, with fixes you try side by side before changing anything.'],
-      ['loans', 'Loans', 'Fixed, variable or fixed-then-variable rates, a repayment schedule and an early repayment simulator.'],
-      ['pensions', 'Pensions', 'Pillar 1 under Law 360/2023 and the Pillar 2 and 3 funds, for each adult.'],
-      ['goals', 'Goals', 'A child’s university, a home, an emergency fund: on track or how much is missing, and how much to set aside each month.'],
+  through: {
+    title: 'Then it shows you a way through.',
+    lead: 'Northstar checks your plan for eight warning signs, in the base and pessimistic cases. Each warning comes with two to four fixes worked out from your own numbers, and you try them side by side before you change anything. For the demo household, one small change is enough:',
+    changes: [
+      ['€ 70', 'more saved each month, until December 2028'],
+      ['3 of 3', 'goals on track, instead of 2 of 3'],
+      ['€ 831,241', 'net worth by December 2056 in the base case, € 3,218 more'],
     ],
-    alt: 'Screenshot of Northstar Wealth: {name}, with a fictional household',
-  },
-
-  romania: {
-    eyebrow: 'Built for Romania',
-    title: 'Romanian rules, calculated, not approximated.',
-    lead: 'International apps don’t know what IRCC or Pillar 2 is. Northstar calculates them, and every rate and threshold shows its source and date. Any amount can be in RON or EUR; totals are in EUR at the BNR rate.',
-    cards: [
-      ['Salaries and tax', 'Net from gross with CAS, CASS, income tax and the personal deduction. The child allowance by age.', ['CAS 25%', 'CASS 10%', 'Personal deduction', 'Child allowance']],
-      ['Loans', 'Fixed, variable or fixed-then-variable rates on IRCC, ROBOR or EURIBOR plus a margin.', ['IRCC', 'ROBOR 3M and 6M', 'EURIBOR', 'Early repayment']],
-      ['Pensions', 'Pillar 1 points, the Pillar 2 and 3 funds, and a lump sum against a monthly payout.', ['Law 360/2023', 'Pillar 2', 'Pillar 3', 'CNPP guide']],
-    ],
+    alt: 'A fix in the app: save € 70 a month more until December 2028. The warning goes away, and 3 of 3 goals are on track instead of 2.',
+    note: 'The demo shows a fictional household. To plan with your own numbers, install the app. Estimates, not financial advice.',
   },
 
   privacy: {
-    eyebrow: 'Privacy',
-    title: 'Your data never leaves home.',
-    lead: 'Northstar runs on your computer. There is no cloud account, nothing is synced, and nothing tracks what you do in the app.',
-    checks: [
-      'The database is encrypted with SQLCipher; its key is protected by your password and by a separate recovery key.',
-      'Backups stay encrypted.',
-      'One button hides every amount on screen, for when you share your screen.',
-      'The app makes only two requests to the internet, with no household data in them: BNR’s EUR/RON rate and the update check.',
+    title: 'Your figures stay at home.',
+    lead: 'Northstar runs on your own computer. There is no account, no cloud and no tracking.',
+    points: [
+      ['Encrypted on your computer', 'The database is encrypted with SQLCipher. Your password opens it, and so does a recovery key you are shown once.'],
+      ['Two requests, no household data', 'The app asks the internet for two things only: BNR’s EUR/RON rate, and whether there is an update.'],
+      ['Backups stay encrypted', 'One file, which you restore from Settings. Before every update, the app backs your data up first.'],
+      ['One button hides every amount', 'For when you share your screen.'],
     ],
-    caution: 'Without the password or the recovery key, the data can’t be opened again. By anyone.',
-    pc: 'Your computer · encrypted',
-    vault: ['Income', 'Loans', 'Property', 'Savings', 'Pensions', 'Goals'],
-    reqs: [
-      ['BNR rate', 'curs.bnr.ro, at most once a day'],
-      ['Updates', 'one small file, on opening'],
-    ],
-    nope: ['Cloud account', 'Sync', 'Ads', 'Tracking'],
+    caution: 'Without the password or the recovery key, nobody can open the data again. Not even us.',
   },
 
-  demo: {
-    eyebrow: 'Interactive demo',
-    title: 'Try it on a fictional family.',
-    lead: 'No account, no email, none of your numbers. Explore the real app with a made-up household: projections, crisis tests, warnings and fixes.',
-    play: 'Start the demo',
-    size: 'Runs in your browser · about 3.5 MB',
-    note: 'The figures are illustrative. Nothing is saved in the demo.',
-    open: 'Open in a new window',
-    frameTitle: 'Northstar Wealth demo',
-    alt: 'The Projections page of the demo',
-  },
-
-  honest: {
-    eyebrow: 'Straight talk',
-    title: 'What Northstar does, and what it doesn’t.',
-    cards: [
-      ['You enter the data by hand', 'It doesn’t connect to your bank. That’s deliberate: nobody gets access to your accounts. The first setup takes time, but you can skip whatever you don’t have.'],
-      ['Estimates, not advice', 'The figures are estimates from your own data and assumptions. It isn’t financial advice; for important decisions, talk to a professional.'],
-      ['Made for Windows', 'The app is made and tested on Windows 10 and 11. Mac and Linux versions exist, but nobody has tested them yet. Its rules are Romanian; its interface is in English.'],
-      ['A free beta', 'It is a beta, free, with signed updates that install from inside the app. Your feedback helps make it better.'],
-    ],
-  },
-
-  faq: {
-    title: 'Questions',
+  beta: {
+    title: 'What to know before you start.',
     items: [
+      ['You enter the figures yourself', 'It doesn’t connect to your bank, on purpose: nobody gets access to your accounts. The first setup takes an evening, and you can skip whatever you don’t have to hand.'],
+      ['Estimates, not advice', 'Everything it shows is worked out from your figures and assumptions. For important decisions, talk to a professional.'],
+      ['Made for Windows, in English', 'It is made and tested on Windows 10 and 11. Mac and Linux versions exist, but nobody has tested them yet. Its rules are Romanian; its interface is in English for now.'],
+      ['A free beta', 'Free while it is in beta. Updates are signed and install from inside the app.'],
+    ],
+    faqTitle: 'Questions',
+    faq: [
       ['Is my data safe?', 'Your data stays on your computer, in a database encrypted with SQLCipher. Its key is protected by your password and, separately, by a recovery key you see once. Encryption doesn’t remove every risk: keep the computer updated and the recovery key somewhere safe and offline.'],
       ['What if I forget my password?', 'Open your data with the recovery key from setup. Without the password and the key, nobody can recover the data, including us.'],
       ['Why doesn’t it connect to my bank?', 'So no third party gets access to your accounts, and the data never leaves your computer. You enter the balances once, then update them in a few minutes each month.'],
-      ['How much does it cost?', 'Northstar is free during the beta.'],
       ['Why does Windows warn me when I install it?', 'The installer isn’t signed with a Microsoft certificate yet, so SmartScreen treats it as unknown. Choose “More info”, then “Run anyway”. Updates from inside the app are signed and verified before they install.'],
       ['Does it work on a Mac or on Linux?', 'There are versions for Macs (Apple silicon and Intel, macOS 11 or newer) and for 64-bit Linux, built from the same code as the Windows app. They are experimental: nobody has tested them yet. If you try one, tell us how it went.'],
-      ['Is this financial advice?', 'No. Northstar is a planning tool: it shows estimates from your own numbers and assumptions. Rates and rules change; you find them in Settings, each with its source and date.'],
       ['Is it only for families with children?', 'No. It is made for two-adult households, with or without children, who want to see where they stand and where they are heading, together.'],
     ],
   },
 
   download: {
-    eyebrow: 'Download',
-    title: 'Start with the demo. Carry on with your family.',
-    lead: 'Installing takes a minute. A first useful plan, an evening.',
+    title: 'Start with the demo, then plan your own.',
+    lead: 'The demo runs in your browser with a fictional household, and there is nothing to install. When you want your own numbers, install the app: it takes a minute, and a first useful plan takes an evening.',
+    demo: 'Try the demo',
+    demoNote: 'About 3.5 MB · nothing is saved',
     card: 'Choose your computer',
     ver: 'Version {version} · free during the beta',
     platforms: {
@@ -178,13 +118,13 @@ export default {
     },
     notes: [
       'The Mac and Linux versions are built from the same code as the Windows one, but nobody has tested them yet.',
-      'On a Mac, if it says Apple can’t check the app: open System Settings → Privacy & Security, and choose Open Anyway.',
-      'On Linux, make the file executable (Properties → Permissions, or chmod +x), then open it.',
+      'On a Mac, if it says Apple can’t check the app, open System Settings, then Privacy & Security, and choose Open Anyway.',
+      'On Linux, make the file executable (Properties, then Permissions, or chmod +x), then open it.',
     ],
     all: 'Every version and its release notes are on {link}.',
     stepsTitle: 'After downloading',
     steps: [
-      ['Run the installer.', 'If Windows warns you, choose “More info”, then “Run anyway”. On a Mac or Linux, see the notes next to the buttons.'],
+      ['Run the installer.', 'If Windows warns you, choose “More info”, then “Run anyway”.'],
       ['Choose a password', 'and write the recovery key down somewhere safe and offline.'],
       ['Try it with demo data', 'or fill in your household with the guide. You can skip anything.'],
       ['Make a backup', 'from Settings when the app reminds you.'],
@@ -193,9 +133,9 @@ export default {
 
   footer: {
     tagline: 'Your family’s financial direction.',
-    links: [['#demo', 'Demo'], ['{releases}', 'All versions'], ['#privacy', 'Privacy'], ['#faq', 'FAQ']],
+    links: [['{demo}', 'Demo'], ['{releases}', 'All versions'], ['#privacy', 'Privacy'], ['#questions', 'Questions']],
     disclaimer:
       'Northstar Wealth is a personal planning tool. Everything it shows, including loan schedules, projections, tax and pension figures, is an estimate based on the data and assumptions you enter, not financial advice. Rates and legal references may be out of date; check them with a qualified professional before making financial decisions.',
   },
-  ids: { how: 'how-it-works', features: 'features', privacy: 'privacy', demo: 'demo', faq: 'faq', download: 'download' },
+  ids: { how: 'how-it-works', privacy: 'privacy', faq: 'questions', download: 'download' },
 };
