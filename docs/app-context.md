@@ -149,6 +149,8 @@ No stable release yet. Installers: Windows 10/11 (64-bit, `.exe`), macOS Apple s
   change anything". Its date is frozen at 13 Dec 2026. About 3.5 MB to download.
 - **Brand:** a gold four-pointed star mark; navy and ivory, with gold accents; Inter as the font.
   Light theme: ivory background, navy text. Dark theme: navy, gold accents.
+  The website (version 2) keeps the star mark and the navy and gold, but uses Instrument Sans
+  (SIL Open Font License), served from `site/assets/fonts/`.
 - **Demo household:** clearly fake names ("Demo Adult A", "Demo Child", "Demo Bank"). Friendlier
   names would mean changing the app's demo data.
 
