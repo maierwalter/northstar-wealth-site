@@ -34,7 +34,7 @@ export default {
       ['Contul copilului', 'și alocația'],
     ],
     after: 'Northstar le pune într-o singură imagine, în euro la cursul BNR. Gospodăria demo are azi o avere netă de 182.151 € și e pe plan.',
-    alt: 'Panoul de control: avere netă 182.151 €, datorii totale 72.362 €, 2.162 lei rămași luna aceasta, pe plan, și două avertismente.',
+    alt: 'Panoul de control arată că gospodăria e pe plan: economiile ajung până în decembrie 2036 în scenariul de bază și se termină în mai 2031 în cel pesimist. Avere netă 182.151 €, datorii totale 72.362 €, 2.162 lei rămași luna aceasta și două avertismente de verificat.',
   },
 
   futures: {

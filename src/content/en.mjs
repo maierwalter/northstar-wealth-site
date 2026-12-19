@@ -33,7 +33,7 @@ export default {
       ['Your child’s account', 'and the child allowance'],
     ],
     after: 'Northstar puts them in one picture, in euro at the BNR rate. The demo household has € 182,151 of net worth today, and is on plan.',
-    alt: 'The dashboard: net worth € 182,151, total debt € 72,362, RON 2,162 left over this month, on plan, and two warnings that need attention.',
+    alt: 'The dashboard: “You are on plan.” Savings last to Dec 2036 in the base case and run out in May 2031 in the pessimistic one. Net worth € 182,151, total debt € 72,362, RON 2,162 left over this month, and two warnings to look at next.',
   },
 
   futures: {
